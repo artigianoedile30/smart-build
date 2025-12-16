@@ -314,6 +314,48 @@ body {
   color: #333;
 }
 
+
+
+/* Esempio per tutti i contenitori principali */
+.container, .header, .content, .footer {
+    width: 100%;
+    max-width: 1200px; /* opzionale per desktop */
+    margin: 0 auto;
+}
+/* Per schermi piccoli */
+@media (max-width: 600px) {
+    .gallery img {
+        width: 45%;  /* già presente */
+    }
+    
+    /* esempio: menu verticale */
+    nav ul {
+        flex-direction: column;
+    }
+
+    h1, h2, h3 {
+        font-size: 90%; /* riduce font su mobile */
+    }
+    
+    .content {
+        padding: 10px;
+    }
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
 /* Mobile responsiveness */
 @media (max-width: 600px) {
   .gallery img {
@@ -356,3 +398,4 @@ body {
 html {
     scroll-behavior: smooth;
 }
+
